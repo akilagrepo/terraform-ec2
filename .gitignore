@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# SSH Keys
+*.pem
+*.ppk
+
+# OS
+.DS_Store
+Thumbs.db
